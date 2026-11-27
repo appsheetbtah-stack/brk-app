@@ -110,8 +110,8 @@ html[data-theme="light"] .theme-toggle .icon-sun { display:block; }
 .menu-sub { font-size:13px; color:var(--text2); }
 .menu-arrow { color:var(--text2); font-size:18px; flex-shrink:0; }
 .dev-tag {
-  font-size:10px; font-weight:800; color:#fff; background:var(--red);
-  padding:2px 8px; border-radius:20px; letter-spacing:.3px;
+  font-size:12px; font-weight:800; color:var(--red); background:none;
+  padding:0; letter-spacing:.3px; white-space:nowrap;
   animation:blink 1.1s ease-in-out infinite;
 }
 @keyframes blink { 0%,100% { opacity:1; } 50% { opacity:.35; } }
@@ -150,6 +150,7 @@ html[data-theme="light"] .theme-toggle .icon-sun { display:block; }
       </div>
       <div class="menu-sub">สร้างโปสเตอร์เวร · หัวเวร/ผู้ช่วย · ตารางเวร</div>
     </div>
+    <span class="dev-tag" style="margin-left:auto;margin-right:6px;">อยู่ระหว่างพัฒนา</span>
     <div class="menu-arrow">›</div>
   </a>
 </div>
